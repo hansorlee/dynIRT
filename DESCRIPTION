@@ -1,0 +1,19 @@
+Package: dynIRT
+Title: Dynamic IRT for Learning Trajectories
+Version: 0.1.0
+Authors@R:
+    person("Hansol", "Lee", email = "hansol@stanford.edu", role = c("aut", "cre"))
+Description: Bayesian dynamic item-response models (Polya-Gamma Gibbs samplers)
+    for estimating latent ability trajectories over time from binary response
+    data, with simulation-study examples. This is a research project organized
+    as a script-based workflow (source "load_all.R"), not an installable package.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    pgdraw,
+    extraDistr,
+    Matrix,
+    progress,
+    mgcv
+Suggests:
+    ggplot2

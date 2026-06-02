@@ -1,0 +1,13 @@
+# ---- R / RStudio ----
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.bak
+
+# ---- OS ----
+.DS_Store
+
+# ---- Example outputs (regenerable) ----
+output/*
+!output/.gitkeep
